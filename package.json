@@ -1,0 +1,17 @@
+{
+  "name": "botticelli-venus-slidev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev src/slides.md --open",
+    "build": "node scripts/build-slides.mjs",
+    "export": "node scripts/export-slides.mjs all",
+    "export:pdf": "node scripts/export-slides.mjs pdf",
+    "export:pptx": "node scripts/export-slides.mjs pptx"
+  },
+  "devDependencies": {
+    "@slidev/cli": "^52.14.2",
+    "@slidev/theme-seriph": "^0.25.0",
+    "playwright-chromium": "^1.59.1"
+  }
+}
