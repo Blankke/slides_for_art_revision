@@ -15,4 +15,8 @@ doc/*.xdv
 doc/*.fls
 doc/*.fdb_latexmk
 doc/*.synctex.gz
-doc/*.pdf
+*.pdf
+doc/*.bbl
+doc/*.blg
+doc/*.run.xml
+*.docx

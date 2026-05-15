@@ -8,6 +8,5 @@
 在本机可通过 WSL 编译：
 
 ```powershell
-wsl.exe bash -lc "cd '/mnt/c/Users/Lenovo/Desktop/中外美术鉴赏/doc' && xelatex -interaction=nonstopmode main.tex && xelatex -interaction=nonstopmode main.tex && mkdir -p output && cp main.pdf output/botticelli-venus-paper.pdf"
+wsl.exe bash -lc "cd '/mnt/c/Users/Lenovo/Desktop/中外美术鉴赏/doc' && xelatex -interaction=nonstopmode main.tex && bibtex main && xelatex -interaction=nonstopmode main.tex && xelatex -interaction=nonstopmode main.tex && mkdir -p output && cp main.pdf output/botticelli-venus-paper.pdf"
 ```
-
